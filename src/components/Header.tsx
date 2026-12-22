@@ -44,9 +44,7 @@ export const Header: React.FC<HeaderProps> = ({
               <h1 className="m-0 text-base sm:text-lg font-semibold leading-snug tracking-tight text-white truncate">
                 सम्पत्ति मूल्याङ्कन तथा कर गणना प्रणाली
               </h1>
-              <p className="m-0 text-xs leading-tight text-slate-300 truncate">
-                Property Valuation &amp; Tax Calculator · Lalitpur
-              </p>
+           
             </div>
           </div>
 
